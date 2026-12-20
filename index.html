@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PixelReplay | Pixel Art Studio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="app-container">
+      <header class="app-header">
+        <h1>PixelReplay 🎨</h1>
+        <p>Create pixel art and replay your creativity.</p>
+      </header>
+
+      <!-- Toolbar -->
+      <section class="toolbar">
+        <div class="color-section">
+          <h3>Color Palette</h3>
+
+          <div id="colorPalette" class="color-palette">
+            <button
+              class="color-btn"
+              data-color="#000000"
+              style="--color: #000000"
+              aria-label="Black"
+            ></button>
+            <button
+              class="color-btn"
+              data-color="#ffffff"
+              style="--color: #ffffff"
+              aria-label="White"
+            ></button>
+            <button
+              class="color-btn"
+              data-color="#ff0000"
+              style="--color: #ff0000"
+              aria-label="Red"
+            ></button>
+            <button
+              class="color-btn"
+              data-color="#00ff00"
+              style="--color: #00ff00"
+              aria-label="Green"
+            ></button>
+            <button
+              class="color-btn"
+              data-color="#0000ff"
+              style="--color: #0000ff"
+              aria-label="Blue"
+            ></button>
+            <button
+              class="color-btn"
+              data-color="#ffff00"
+              style="--color: #ffff00"
+              aria-label="Yellow"
+            ></button>
+            <button
+              class="color-btn"
+              data-color="#ff00ff"
+              style="--color: #ff00ff"
+              aria-label="Magenta"
+            ></button>
+            <button
+              class="color-btn"
+              data-color="#00ffff"
+              style="--color: #00ffff"
+              aria-label="Cyan"
+            ></button>
+          </div>
+
+          <label for="customColor">Custom Color</label>
+          <input type="color" id="customColor" value="#ff0000" />
+
+          <button id="eraserBtn" type="button">Eraser</button>
+        </div>
+
+        <!-- History Controls -->
+        <div class="history-controls">
+          <h3>Edit History</h3>
+          <button id="undoBtn" type="button" disabled>Undo</button>
+          <button id="redoBtn" type="button" disabled>Redo</button>
+        </div>
+
+        <!-- Replay Controls -->
+        <div class="replay-controls">
+          <h3>Time-Lapse Replay</h3>
+
+          <label for="replaySpeed">Replay Speed</label>
+          <select id="replaySpeed">
+            <option value="1">1x</option>
+            <option value="2">2x</option>
+            <option value="4">4x</option>
+          </select>
+
+          <button id="replayBtn" type="button">Replay</button>
+          <button id="clearBtn" type="button">Clear Board</button>
+        </div>
+      </section>
+
+      <!-- Drawing Area -->
+      <section class="drawing-section">
+        <h2>Your Canvas</h2>
+
+        <div
+          id="pixelGrid"
+          class="pixel-grid"
+          role="grid"
+          aria-label="16 by 16 pixel art drawing grid"
+        ></div>
+
+        <p id="statusMessage" role="status" aria-live="polite">
+          Select a color and start drawing!
+        </p>
+      </section>
+
+      <footer>
+        <p>PixelReplay | Built with HTML, CSS & JavaScript</p>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
